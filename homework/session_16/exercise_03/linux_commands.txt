@@ -23,3 +23,6 @@ ss -ltn '( sport = :51339 )'
 
 # hyprctl output create headless; Vim/Kitty đọc cấu hình, log và kết quả thực tế; grim chụp theo hình học cửa sổ; hyprctl output remove HEADLESS-3.
 # Kiểm tra PNG, SHA-256, nội dung audit và liên kết README.
+
+# Đã tạo và đẩy repository sau audit:
+gh repo create ng-trng-phcc/md05_ss16_bai_03 --public --source . --remote origin --push
