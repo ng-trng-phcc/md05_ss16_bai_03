@@ -1,0 +1,6 @@
+plaintext INFO before HTTP 200 body: {"status":"ok"}
+plaintext exception HTTP 500 body: {"message":"Intentional logging demonstration","status":"error"}
+plaintext INFO after HTTP 200 body: {"status":"ok"}
+json INFO before HTTP 200 body: {"status":"ok"}
+json exception HTTP 500 body: {"message":"Intentional logging demonstration","status":"error"}
+json INFO after HTTP 200 body: {"status":"ok"}

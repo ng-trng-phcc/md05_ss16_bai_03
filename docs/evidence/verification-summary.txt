@@ -1,0 +1,11 @@
+Spring Boot application startup: PASS
+LogstashEncoder initialization: PASS
+INFO endpoint HTTP 200: PASS
+Exception endpoint HTTP 500: PASS
+Application remains operational: PASS
+Plaintext exception multiline: PASS
+JSON parsing and one object per physical line: PASS
+ERROR event and complete stack_trace: PASS
+Nested exception cause: PASS
+Console and rolling file JSON: PASS
+Overall verification: PASS

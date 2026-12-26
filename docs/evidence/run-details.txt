@@ -1,0 +1,2 @@
+Isolated port: 51339
+JSON file: logs/json-verification-78XEFe/app.log

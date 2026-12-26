@@ -1,0 +1,25 @@
+Các lệnh đã chạy, không gồm nội dung tạo tệp:
+cat /etc/os-release
+git --version
+gh --version
+gh auth status
+gh api user --jq .login
+java -version
+mvn --version
+free -h
+df -h /home/white_ember/DevOps-Lab
+ss -ltnp
+git -C /home/white_ember/DevOps-Lab/md05_ss16_bai_02 status --porcelain
+git -C /home/white_ember/DevOps-Lab/md05_ss16_bai_02 rev-parse HEAD
+git -C /home/white_ember/DevOps-Lab/md05_ss16_bai_02 archive 766d766052b06662dcf643eada6550f2408e381b pom.xml src
+# Snapshot tách biệt; không sao chép .git, target hoặc log cũ.
+mvn -B -ntp -Dmaven.repo.local=/tmp/ss16ex03-maven-cache clean package
+mvn -B -ntp -Dmaven.repo.local=/tmp/ss16ex03-maven-cache org.apache.maven.plugins:maven-dependency-plugin:3.8.1:tree '-Dincludes=net.logstash.logback:logstash-logback-encoder,ch.qos.logback:*,com.fasterxml.jackson.core:*,tools.jackson.core:*'
+jar tf target/logging-profile-demo.jar
+scripts/verify-structured-logging.sh
+# Script chạy baseline và JSON trong hai tiến trình riêng, chọn port loopback, curl 200/500/200, dừng đúng PID, kiểm log file và stdout.
+python3 scripts/verify-json-logs.py docs/evidence/structured-json.log logs/json-verification-78XEFe/app.log
+ss -ltn '( sport = :51339 )'
+
+# hyprctl output create headless; Vim/Kitty đọc cấu hình, log và kết quả thực tế; grim chụp theo hình học cửa sổ; hyprctl output remove HEADLESS-3.
+# Kiểm tra PNG, SHA-256, nội dung audit và liên kết README.

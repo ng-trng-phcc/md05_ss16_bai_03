@@ -1,0 +1,13 @@
+Physical lines: 26
+Valid JSON objects: 26
+Invalid JSON lines: 0
+Unexpected blank lines: 0
+INFO events: 21
+ERROR events: 3
+INFO probe events: 2
+Exception probe events: 1
+stack_trace: present
+Exception type and nested cause: present
+Decoded stack trace lines: 52
+Exception event physical lines: 1
+Console and rolling file events: identical
